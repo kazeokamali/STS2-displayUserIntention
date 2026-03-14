@@ -1,0 +1,7 @@
+﻿{
+  "pck_name": "displayUserIntention",
+  "name": "Display User Intention",
+  "author": "zed",
+  "description": "Shows whether multiplayer players currently hold configured debuff cards in hand",
+  "version": "v0.1.0"
+}
